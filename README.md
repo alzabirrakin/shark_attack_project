@@ -4,6 +4,8 @@ Ironhack Data Analytics Bootcamp · Mini project (December 2026)
 
 **Team:** Muhammad Al Zabir Rakin, Laura Díaz Marugán, Ali Gasanov
 
+**📽️ Presentation:** https://docs.google.com/presentation/d/1grRevMLgEb79BqZj2TfCp94uhA5qhwYk/edit?usp=sharing&ouid=102184970067348785167&rtpof=true&sd=true
+
 ---
 
 ## 📌 Project overview
