@@ -2,7 +2,7 @@
 
 Ironhack Data Analytics Bootcamp · Mini project (December 2026)
 
-**Team:** Ali Gasanov · Laura · Rakin
+**Team:** Muhammad Al Zabir Rakin, Laura Díaz Marugán, Ali Gasanov
 
 ---
 
