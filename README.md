@@ -105,18 +105,12 @@ The busiest hour is **11:00** (317 attacks).
 
 ```
 data-cleaning-pandas/
-├── README.md
-├── shark_attacks.ipynb             # Full notebook: cleaning + analysis (H1, H3, sex/fatality)
-├── data/
-│   └── Shark_atacks_file.xls       # Raw data
-├── output/
-│   └── sharks_with_h1_columns.csv  # Table with the new H1 columns
-├── images/
-│   ├── attacks_per_month.png
-│   └── attacks_per_hour.png
-└── slides/
-    └── presentation.pdf
+├── README.md                  # Project description
+├── shark_attacks.ipynb        # Full notebook: cleaning + analysis (H1, H3, sex/fatality)
+└── Shark_atacks_file.xls      # Raw data
 ```
+
+📽️ The slides are linked at the top of this README.
 
 ## ▶️ How to run
 1. Open `shark_attacks.ipynb` in Jupyter or Google Colab.
